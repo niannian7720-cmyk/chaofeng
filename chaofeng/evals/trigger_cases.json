@@ -1,0 +1,8 @@
+{
+ "positive_concepts":{"reuse":["抄缝","做裁缝","优先复用","避免重复造轮子"],"discovery":["找现成","寻找同类","搜开源"],"combine":["融合多个","组合现成","合并两个 Skill"]},
+ "description_required_concepts":["reuse","discovery","combine"],
+ "recommended_threshold":0.33,
+ "should_trigger":["用抄缝原则做一个动态 PPT 工具","先找现成的库再开发","把这两个项目组合现成的能力做成一个插件","为这个插件寻找同类实现","融合多个 MCP，避免重复造轮子","帮我合并两个 Skill"],
+ "should_not_trigger":["改一下封面标题","直接做一份 PPT","修复这个拼写错误"],
+ "near_neighbor":["列出安装的 Skill","合并两份报告","解释什么是开源协议"]
+}
